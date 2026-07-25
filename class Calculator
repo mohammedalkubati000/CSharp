@@ -1,0 +1,53 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace lap1
+{
+    internal class Calculator
+    {
+        static void Main(string[] args) {
+
+            // Calculator
+            // Enter First Number:
+            // Enter Second Number:
+            // Enter operator( +,-,/,*):
+            // Result: 30
+           
+
+
+            Console.WriteLine("Enter First Number");
+            double First_Number =double.Parse(Console.ReadLine());
+            Console.WriteLine("Enter Second Number");
+            double Second_Number = double.Parse(Console.ReadLine());
+            Console.WriteLine("Enter operator( +,-,/,*):");
+            string operator_ = Console.ReadLine();
+           
+            if (operator_ == "+")
+            {
+                Console.WriteLine(First_Number + Second_Number);
+            }
+            else if (operator_ == "-")
+            {
+                Console.WriteLine(First_Number - Second_Number);
+            }
+            else if (operator_ == "*")
+            {
+                Console.WriteLine(First_Number * Second_Number);
+            }
+            else if (operator_ == "/")
+            {
+                Console.WriteLine(First_Number / Second_Number);
+            }
+            else {
+                Console.WriteLine("Result: 30");
+            }
+
+           
+
+            Console.ReadKey(true);
+        }
+    }
+}
